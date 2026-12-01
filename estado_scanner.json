@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-28T01:39:53+01:00",
-  "ultima_sesion": "2026-11-26",
+  "actualizado": "2026-12-01T08:52:40+01:00",
+  "ultima_sesion": "2026-11-27",
   "notificados": {
     "entradas": {
       "EDV.L#2026-11-10": "referencia inicial",
@@ -12,7 +12,8 @@
       "ADYEN.AS#2026-10-16": "referencia inicial",
       "AZN.L#2026-10-16": "referencia inicial",
       "KGF.L#2026-10-16": "referencia inicial",
-      "IMB.L#2026-11-26": "2026-11-28T01:39:46+01:00"
+      "IMB.L#2026-11-26": "2026-11-28T01:39:46+01:00",
+      "BAB.L#2026-11-27": "2026-12-01T08:52:39+01:00"
     },
     "pendientes": {
       "IMB.L#2026-11-25": "2026-11-27T02:07:23+01:00",
