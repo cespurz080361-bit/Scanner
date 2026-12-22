@@ -1,2 +1,2 @@
 pais,sector,nombre,ticker,indices,divisa,fecha_senal,P0,P1,P2,W1,W2,caida_pct,fecha_top,SL_P0,SL_TStop,TP1,TP2,TP3,TP4,fecha_disparo,entrada_prevista
-Reino Unido,Industria,Babcock International,BAB.L,FTSE100,GBP,2026-11-24,8.712,10.81,9.736,2.098,1.074,42.9,2026-01-14,8.712,9.4138,11.4737,11.884,12.5477,13.2115,2026-11-26,próxima apertura
+Reino Unido,Industria,BAE Systems,BA.L,FTSE100,GBP,2026-12-22,18.055,21.6,19.895,3.545,1.705,23.5,2026-03-18,18.055,19.3835,22.6537,23.305,24.3587,25.4124,2026-12-22,próxima apertura
