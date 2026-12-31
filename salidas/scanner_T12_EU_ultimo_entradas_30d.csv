@@ -1,3 +1,3 @@
 pais,sector,nombre,ticker,indices,divisa,fecha_senal,P0,P1,P2,W1,W2,caida_pct,fecha_top,SL_P0,SL_TStop,TP1,TP2,TP3,TP4,fecha_disparo,fecha_entrada,entrada,hueco_TStop,dias_desde_entrada,estado,cierre_actual,var_desde_entrada_pct
-Francia,Servicios financieros,Société Générale,GLE.PA,CAC40,EUR,2026-12-22,61.33,72.08,63.17,10.75,8.91,27.7,2026-08-06,61.33,60.497,77.5864,80.99,86.4964,92.0028,2026-12-23,2026-12-24,70.06,no,3,sin eventos,71.29,1.76
-Reino Unido,Industria,BAE Systems,BA.L,FTSE100,GBP,2026-12-22,18.055,21.6,19.895,3.545,1.705,23.5,2026-03-18,18.055,19.3835,22.6537,23.305,24.3587,25.4124,2026-12-22,2026-12-23,21.41,no,3,sin eventos,21.65,1.12
+Francia,Servicios financieros,Société Générale,GLE.PA,CAC40,EUR,2026-12-22,61.33,72.08,63.17,10.75,8.91,27.7,2026-08-06,61.33,60.497,77.5864,80.99,86.4964,92.0028,2026-12-23,2026-12-24,70.06,no,4,sin eventos,70.82,1.08
+Reino Unido,Industria,BAE Systems,BA.L,FTSE100,GBP,2026-12-22,18.055,21.6,19.895,3.545,1.705,23.5,2026-03-18,18.055,19.3835,22.6537,23.305,24.3587,25.4124,2026-12-22,2026-12-23,21.41,no,4,sin eventos,21.75,1.59
